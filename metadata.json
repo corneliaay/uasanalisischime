@@ -1,0 +1,8 @@
+{
+  "name": "Remix GS (LG) Remix Chime Financial: Studi Kasus Bank Digital Fintech",
+  "description": "Analisis model bank digital berbasis kemitraan fintech pada layanan Chime Financial di Amerika Serikat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
